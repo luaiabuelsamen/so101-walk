@@ -1,0 +1,6 @@
+mujoco>=3.2
+torch
+numpy
+imageio
+imageio-ffmpeg
+feetech-servo-sdk

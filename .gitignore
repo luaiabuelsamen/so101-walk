@@ -1,0 +1,7 @@
+third_party/
+runs/
+results/
+__pycache__/
+*.pyc
+deploy/logs/
+checkpoints/eval/
